@@ -5,96 +5,35 @@
 [![Statistics](https://img.shields.io/badge/Focus-Inferential%20Statistics-orange?style=flat-square)]()
 [![Sports Analytics](https://img.shields.io/badge/Domain-Sports%20Analytics-purple?style=flat-square)]()
 
-## Project Overview
+# Statistical Analysis of Marathon Performance Across Age Groups
 
-This project examines how age influences marathon performance using real-world finish-time data from female Berlin Marathon runners. The analysis applies descriptive statistics, one-way ANOVA, assumption testing, and post-hoc multiple comparison procedures to evaluate whether finish times differ significantly across age groups.
+Inferential statistics project analyzing how age influences marathon finish times among female Berlin Marathon runners.
 
-## Research Question
+## Methods
 
-**How significantly does age influence endurance performance in marathon running?**
-
-## Dataset
-
-The analysis uses female Berlin Marathon finish-time data with the following key variables:
-
-- `agegroup`: runner age category  
-- `time`: marathon finish time in seconds  
-
-Age groups include: **30, 35, 40, 45, 50, and 55**.
-
-## Methodology
-
-- Descriptive statistics by age group
-- Distribution and group-wise finish-time analysis
-- One-way ANOVA for global group comparison
-- Assumption validation using Q-Q plots and Levene’s test
-- Pairwise comparisons between age groups
-- Bonferroni-adjusted two-sample tests
-- Tukey HSD post-hoc analysis with confidence intervals
+- Descriptive statistics
+- One-way ANOVA
+- Levene’s test
+- Q-Q plot diagnostics
+- Tukey HSD post-hoc test
+- Bonferroni correction
 
 ## Key Findings
 
-- Marathon finish times differed significantly across age groups.
-- The largest performance difference was observed between the 30 and 55 age groups.
-- Adjacent age groups showed smaller and often less pronounced differences.
-- Results suggest a gradual decline in endurance performance with increasing age.
-- Multiple comparison corrections helped control false-positive findings and improved statistical reliability.
+- Significant differences in finish times were found across age groups.
+- The largest performance gap appeared between the 30 and 55 age groups.
+- Results suggest a gradual decline in endurance performance with age.
+- Multiple comparison methods improved the reliability of statistical conclusions.
 
-## Tools & Technologies
+## Tools
 
-R, ggplot2, dplyr, car, multcomp, ANOVA, Tukey HSD, Bonferroni correction, Levene’s test, Q-Q plots, statistical inference.
+R, ANOVA, Tukey HSD, Bonferroni Correction, Levene’s Test, Q-Q Plots, Statistical Inference
 
-## Skills Demonstrated
+## Skills
 
-- Inferential statistics
-- Hypothesis testing
-- ANOVA modeling
-- Post-hoc analysis
-- Assumption checking
-- Sports data analytics
-- Statistical visualization
-- Reproducible analysis in R
-
-## Repository Structure
-
-```text
-marathon-performance-age-analysis/
-│
-├── README.md
-├── LICENSE
-├── .gitignore
-│
-├── data/
-│   └── marathon_women_berlin.csv
-│
-├── scripts/
-│   └── analysis.R
-│
-├── docs/
-│   └── project_brief.pdf
-│
-├── reports/
-│   └── project_summary.md
-│
-├── figures/
-│   └── .gitkeep
-│
-└── outputs/
-    └── .gitkeep
-```
-
-## How to Run
-
-```bash
-Rscript scripts/analysis.R
-```
+Hypothesis Testing, Inferential Statistics, Sports Analytics, Statistical Modeling, Data Analysis
 
 ## Author
 
-**Mosfiqun Nahid Hassan**  
-MSc Data Science Candidate, TU Dortmund University  
-Statistical Analytics • Data Science • Inferential Statistics
-
-## License
-
-This project is released under the MIT License.
+Mosfiqun Nahid Hassan  
+MSc Data Science Candidate, TU Dortmund University
